@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.preview/
+brand/avatar.png

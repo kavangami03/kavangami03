@@ -1,0 +1,68 @@
+{
+  "file": "avatar.png",
+  "background": "#060606",
+  "swatches": [
+    {
+      "hex": "#9e0d08",
+      "share": 0.496,
+      "L": 0.444,
+      "C": 0.175,
+      "H": 29,
+      "name": "orange"
+    },
+    {
+      "hex": "#1b1e1a",
+      "share": 0.344,
+      "L": 0.23,
+      "C": 0.009,
+      "H": 138,
+      "name": "neutral"
+    },
+    {
+      "hex": "#3c1e18",
+      "share": 0.049,
+      "L": 0.275,
+      "C": 0.048,
+      "H": 32,
+      "name": "orange"
+    },
+    {
+      "hex": "#af6550",
+      "share": 0.045,
+      "L": 0.585,
+      "C": 0.101,
+      "H": 37,
+      "name": "orange"
+    },
+    {
+      "hex": "#6f1813",
+      "share": 0.033,
+      "L": 0.359,
+      "C": 0.122,
+      "H": 28,
+      "name": "orange"
+    },
+    {
+      "hex": "#663f31",
+      "share": 0.019,
+      "L": 0.41,
+      "C": 0.06,
+      "H": 40,
+      "name": "orange"
+    },
+    {
+      "hex": "#080102",
+      "share": 0.011,
+      "L": 0.095,
+      "C": 0.026,
+      "H": 9,
+      "name": "neutral"
+    }
+  ],
+  "roles": {
+    "primary": "#9e0d08",
+    "secondary": null,
+    "dark": "#080102"
+  },
+  "notes": []
+}

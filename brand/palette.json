@@ -1,0 +1,151 @@
+{
+  "name": "Kavan Gami",
+  "source": "manual",
+  "primary": "#9e0d08",
+  "accent": null,
+  "neutral": "warm",
+  "brand": {
+    "50": "#fff4f1",
+    "100": "#ffe4dd",
+    "200": "#ffcbbe",
+    "300": "#ffa996",
+    "400": "#f97c64",
+    "500": "#e15842",
+    "600": "#c14131",
+    "700": "#9e0d08",
+    "800": "#7e231c",
+    "900": "#621a15",
+    "950": "#430c0a"
+  },
+  "brandAnchor": 700,
+  "accentRamp": null,
+  "gray": {
+    "50": "#fbfaf8",
+    "100": "#f2f0ed",
+    "200": "#e3e1dd",
+    "300": "#cdcac5",
+    "400": "#a5a19c",
+    "500": "#78746e",
+    "600": "#5e5a55",
+    "700": "#48443f",
+    "800": "#302d29",
+    "900": "#1e1b18",
+    "950": "#0f0d0a"
+  },
+  "roles": {
+    "canvas": "#ffffff",
+    "surface": "#fbfaf8",
+    "surface-2": "#f2f0ed",
+    "ink": "#0f0d0a",
+    "copy": "#48443f",
+    "muted": "#78746e",
+    "line": "#e3e1dd",
+    "line-strong": "#cdcac5",
+    "primary": "#9e0d08",
+    "primary-hover": "#7e231c",
+    "on-primary": "#ffffff",
+    "primary-soft": "#fff4f1",
+    "primary-ink": "#9e0d08",
+    "link": "#9e0d08",
+    "ring": "#e15842",
+    "success": "#1f7a4d",
+    "warning": "#a15c07",
+    "danger": "#b42318"
+  },
+  "dark": {
+    "canvas": "#0f0d0a",
+    "surface": "#1e1b18",
+    "surface-2": "#302d29",
+    "ink": "#ffffff",
+    "copy": "#e3e1dd",
+    "muted": "#a5a19c",
+    "line": "#302d29",
+    "line-strong": "#48443f",
+    "link": "#ffa996"
+  },
+  "checks": [
+    {
+      "label": "ink on canvas",
+      "fg": "#0f0d0a",
+      "bg": "#ffffff",
+      "wcag": 19.4,
+      "apca": 106,
+      "min": 7,
+      "pass": true
+    },
+    {
+      "label": "copy on canvas",
+      "fg": "#48443f",
+      "bg": "#ffffff",
+      "wcag": 9.66,
+      "apca": 92,
+      "min": 7,
+      "pass": true
+    },
+    {
+      "label": "muted on canvas",
+      "fg": "#78746e",
+      "bg": "#ffffff",
+      "wcag": 4.64,
+      "apca": 72,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "label": "copy on surface",
+      "fg": "#48443f",
+      "bg": "#fbfaf8",
+      "wcag": 9.26,
+      "apca": 89,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "label": "on-primary on primary",
+      "fg": "#ffffff",
+      "bg": "#9e0d08",
+      "wcag": 8.35,
+      "apca": -91,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "label": "link on canvas",
+      "fg": "#9e0d08",
+      "bg": "#ffffff",
+      "wcag": 8.35,
+      "apca": 87,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "label": "primary-ink on primary-soft",
+      "fg": "#9e0d08",
+      "bg": "#fff4f1",
+      "wcag": 7.74,
+      "apca": 81,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "label": "dark: copy on canvas",
+      "fg": "#e3e1dd",
+      "bg": "#0f0d0a",
+      "wcag": 14.86,
+      "apca": -88,
+      "min": 7,
+      "pass": true
+    },
+    {
+      "label": "dark: link on canvas",
+      "fg": "#ffa996",
+      "bg": "#0f0d0a",
+      "wcag": 10.5,
+      "apca": -68,
+      "min": 4.5,
+      "pass": true
+    }
+  ],
+  "aiLook": [],
+  "fonts": null
+}

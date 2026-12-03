@@ -1,0 +1,54 @@
+# Rebuilds the live stats card and the contribution snake every day and
+# publishes them to the `output` branch, which README.md points at.
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # daily, 05:47 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --omit=dev
+
+      - name: Build activity card
+        run: node scripts/build-stats.mjs --out dist
+        env:
+          # Optional: add a STATS_TOKEN secret (classic token, read:user) to count private work too.
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Build contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#e15842&color_dots=#1e1b18,#621a15,#9e0d08,#e15842,#ffa996
+            dist/snake-light.svg?color_snake=#9e0d08&color_dots=#f2f0ed,#ffcbbe,#f97c64,#c14131,#7e231c
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Update profile cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

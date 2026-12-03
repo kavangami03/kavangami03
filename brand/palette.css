@@ -1,0 +1,64 @@
+/* Kavan Gami: colour system by kavan-color-fonts (manual). Brand #9e0d08, neutrals: warm. */
+@theme static {
+  /* Brand ramp (exact brand colour at 700) */
+  --color-brand-50: #fff4f1;
+  --color-brand-100: #ffe4dd;
+  --color-brand-200: #ffcbbe;
+  --color-brand-300: #ffa996;
+  --color-brand-400: #f97c64;
+  --color-brand-500: #e15842;
+  --color-brand-600: #c14131;
+  --color-brand-700: #9e0d08;
+  --color-brand-800: #7e231c;
+  --color-brand-900: #621a15;
+  --color-brand-950: #430c0a;
+
+  /* Neutrals (warm) */
+  --color-gray-50: #fbfaf8;
+  --color-gray-100: #f2f0ed;
+  --color-gray-200: #e3e1dd;
+  --color-gray-300: #cdcac5;
+  --color-gray-400: #a5a19c;
+  --color-gray-500: #78746e;
+  --color-gray-600: #5e5a55;
+  --color-gray-700: #48443f;
+  --color-gray-800: #302d29;
+  --color-gray-900: #1e1b18;
+  --color-gray-950: #0f0d0a;
+
+  /* Semantic roles: use these in components */
+  --color-canvas: #ffffff;
+  --color-surface: #fbfaf8;
+  --color-surface-2: #f2f0ed;
+  --color-ink: #0f0d0a; /* 19.4:1 on canvas */
+  --color-copy: #48443f; /* 9.7:1 on canvas */
+  --color-muted: #78746e; /* 4.6:1 on canvas */
+  --color-line: #e3e1dd;
+  --color-line-strong: #cdcac5;
+  --color-primary: #9e0d08; /* 8.4:1 with on-primary */
+  --color-primary-hover: #7e231c;
+  --color-on-primary: #ffffff;
+  --color-primary-soft: #fff4f1;
+  --color-primary-ink: #9e0d08;
+  --color-link: #9e0d08; /* 8.4:1 on canvas */
+  --color-ring: #e15842;
+  --color-success: #1f7a4d;
+  --color-warning: #a15c07;
+  --color-danger: #b42318;
+}
+
+/* Dark tone: put .theme-dark on a section (or on <html> for a dark site) */
+@utility theme-dark {
+  --color-canvas: #0f0d0a;
+  --color-surface: #1e1b18;
+  --color-surface-2: #302d29;
+  --color-ink: #ffffff;
+  --color-copy: #e3e1dd;
+  --color-muted: #a5a19c;
+  --color-line: #302d29;
+  --color-line-strong: #48443f;
+  --color-link: #ffa996;
+  background: var(--color-canvas);
+  color: var(--color-copy);
+  color-scheme: dark;
+}
